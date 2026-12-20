@@ -24,6 +24,8 @@ lib-cov
 
 # Coverage directory used by tools like istanbul
 coverage
+# Keep the hand-written coverage records under docs/
+!docs/coverage/
 *.lcov
 
 # nyc test coverage
